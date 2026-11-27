@@ -1,0 +1,66 @@
+﻿<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>레드향 주문하기</title>
+    <link rel="stylesheet" href="../css/ex11.css" />
+  </head>
+  <body>
+    <main class="order-page">
+      <h1>레드향 주문하기</h1>
+      <img
+        class="product-image"
+        src="../img/orange.png"
+        alt="반으로 자른 레드향과 통 레드향"
+      />
+
+      <form>
+        <fieldset class="shipping">
+          <legend>배송 정보</legend>
+          <div class="form-row">
+            <label for="product">주문 상품</label>
+            <input id="product" type="text" value="상품용 3KG" readonly />
+          </div>
+          <div class="form-row">
+            <label for="name">이름</label>
+            <input id="name" type="text" autocomplete="name" />
+          </div>
+          <div class="form-row">
+            <label for="address">배송 주소</label>
+            <input id="address" type="text" autocomplete="street-address" />
+          </div>
+          <div class="form-row">
+            <label for="email">이메일</label>
+            <input id="email" type="email" autocomplete="email" />
+          </div>
+          <div class="form-row">
+            <label for="phone">연락처</label>
+            <input
+              id="phone"
+              type="tel"
+              autocomplete="tel"
+              placeholder="하이픈 빼고 입력해 주세요 (01012345678)"
+            />
+          </div>
+          <div class="form-row">
+            <label for="delivery">배송 지정</label>
+            <div class="delivery-date">
+              <input
+                id="delivery"
+                type="date"
+                aria-describedby="delivery-help"
+              />
+              <small id="delivery-help">(주문일로부터 최소 3일 이후)</small>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button type="button">주문하기</button>
+          <button type="button">취소하기</button>
+        </div>
+      </form>
+    </main>
+  </body>
+</html>
